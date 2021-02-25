@@ -32,15 +32,21 @@ sudo pip3 install -r requirements.txt
 
 - Execute the following commands to allow the PGSparkLite-Pedal startup script to run;
 
-`sudo chmod +x pgsparklite-pedal.sh`
+```
+sudo chmod +x pgsparklite-pedal.sh
+```
 
 - Enter the following command, it will open the rc.local startup script in the nano text editor;
 
-`sudo nano /etc/rc.local`
+```
+sudo nano /etc/rc.local
+```
 
 - Paste the following text below the `/home/pi/PGSparkLite/pgsparklite.sh &` line
 
-`/home/pi/PGSparkLite-Pedal/pgsparklite-pedal.sh &`
+```
+/home/pi/PGSparkLite-Pedal/pgsparklite-pedal.sh &
+```
 
 - Press `Ctrl+O`, then press Enter to save the changes
 - Press `Ctrl+X` to exit the nano text editor
