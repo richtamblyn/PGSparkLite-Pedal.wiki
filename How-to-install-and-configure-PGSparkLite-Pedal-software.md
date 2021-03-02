@@ -30,6 +30,12 @@ sudo pip3 install -r requirements.txt
 
 ## Setup the PGSparkLite-Pedal client
 
+- Execute the following command to create a configuration file (You may or may not need to edit this later to change GPIO assignments or OLED screen resolution);
+
+```
+cp config_example.py config.py
+```
+
 - Execute the following commands to allow the PGSparkLite-Pedal startup script to run;
 
 ```
