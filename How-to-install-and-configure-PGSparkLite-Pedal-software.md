@@ -1,5 +1,3 @@
-# NOTE: This documentation is currently under construction !!!
-
 # Prerequisites
 
 - Raspberry Pi Zero W running the latest version of PGSparkLite (https://github.com/richtamblyn/PGSparkLite)
