@@ -15,7 +15,7 @@ sudo apt install -y python3-rpi.gpio
 - When the pedal is switched on we use the MOD LED to indicate the unit has power until the pedal software takes over and shows the status via the OLED display. To do this we need to enable the GPIO serial port, enter the following;
 
 ```
-sudo nano /boot/config/txt
+sudo nano /boot/config.txt
 ```
 
 - Page down to the bottom of the file and add the following line:
