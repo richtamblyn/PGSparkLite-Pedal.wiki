@@ -51,10 +51,12 @@ sudo pip3 install -r requirements.txt
 cp config_example.py config.py
 ```
 
-- Execute the following commands to allow the PGSparkLite-Pedal startup script to run;
+- Execute the following commands to allow the PGSparkLite-Pedal startup and shutdown scripts to run;
 
 ```
 sudo chmod +x pgsparklite-pedal.sh
+sudo chmod +x power_off.sh
+sudo cp power_off.sh /lib/systemd/system-shutdown/power_off.sh
 ```
 
 - Enter the following command, it will open the rc.local startup script in the nano text editor;
@@ -71,3 +73,5 @@ sudo nano /etc/rc.local
 
 - Press `Ctrl+O`, then press Enter to save the changes
 - Press `Ctrl+X` to exit the nano text editor
+
+
