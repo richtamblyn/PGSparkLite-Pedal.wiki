@@ -12,6 +12,23 @@ sudo apt install -y python3-pil
 sudo apt install -y python3-rpi.gpio
 ```
 
+# Enable GPIO Serial Port
+
+- When the pedal is switched on we use the MOD LED to indicate the unit has power until the pedal software takes over and shows the status via the OLED display. To do this we need to enable the GPIO serial port, enter the following;
+
+```
+sudo nano /boot/config/txt
+```
+
+- Page down to the bottom of the file and add the following line:
+
+```
+enable_uart=1
+```
+
+- Press `Ctrl+O`, then press Enter to save the changes
+- Press `Ctrl+X` to exit the nano text editor
+
 # Install PGSparkLite-Pedal
 
 - Execute the following commands to download the latest version of PGSparkLite-Pedal to `/home/pi/PGSparkLite-Pedal`;
