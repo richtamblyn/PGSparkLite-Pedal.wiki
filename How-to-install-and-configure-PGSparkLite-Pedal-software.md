@@ -126,21 +126,12 @@ mod_button_gpio = 13
 sudo chmod +x pgsparklite-pedal.sh
 sudo chmod +x power_off.sh
 sudo cp power_off.sh /lib/systemd/system-shutdown/power_off.sh
+sudo cp pgsparklite-pedal.service /etc/systemd/system/pgsparklite-pedal.service
+sudo systemctl enable pgsparklite-pedal.service
 ```
 
-- Enter the following command, it will open the rc.local startup script in the nano text editor;
+- Execute the following command to start the PGSparkLite Pedal service;
 
 ```
-sudo nano /etc/rc.local
+sudo systemctl start pgsparklite-pedal
 ```
-
-- Paste the following text below the `/home/pi/PGSparkLite/pgsparklite.sh &` line
-
-```
-/home/pi/PGSparkLite-Pedal/pgsparklite-pedal.sh &
-```
-
-- Press `Ctrl+O`, then press Enter to save the changes
-- Press `Ctrl+X` to exit the nano text editor
-
-
