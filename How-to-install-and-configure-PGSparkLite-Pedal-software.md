@@ -10,9 +10,9 @@ sudo apt install -y python3-pil
 sudo apt install -y python3-rpi.gpio
 ```
 
-# Enable GPIO Serial Port
+# Modify /boot/config.txt
 
-- When the pedal is switched on we use the MOD LED to indicate the unit has power until the pedal software takes over and shows the status via the OLED display. To do this we need to enable the GPIO serial port, enter the following;
+- When the pedal is switched on we use the Mod LED to indicate the unit has power until the pedal software takes over and shows the status via the OLED display. To do this we need to enable the GPIO serial port, enter the following to edit the config file;
 
 ```
 sudo nano /boot/config.txt
@@ -22,6 +22,12 @@ sudo nano /boot/config.txt
 
 ```
 enable_uart=1
+```
+
+- Now find the line `dtparam=i2c_arm=on` and edit it to look like the line below (if it's not there just add the following line). This increases the refresh speed of the OLED display;
+
+```
+dtparam=i2c_arm=on,i2c_arm_baudrate=400000
 ```
 
 - Press `Ctrl+O`, then press Enter to save the changes
