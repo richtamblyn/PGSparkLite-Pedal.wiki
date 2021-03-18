@@ -4,11 +4,30 @@
 
 # Add dependencies for footswitches, LEDs and OLED display
 
+- SSH to your Raspberry Pi and install the software dependencies using the following commands;
+
 ```sudo apt install -y python3-dev
 sudo apt install -y python-smbus i2c-tools
 sudo apt install -y python3-pil
 sudo apt install -y python3-rpi.gpio
 ```
+
+# Enable the I2C interface
+
+- The I2C interface is required to use the OLED display but is disabled by default so we must enable it. Enter the following command;
+
+```
+sudo raspi-config
+```
+
+- The Raspberry Pi Software Configuration Tool should now load.
+- Use the cursor keys to move the menu selection to `3 Interface Options` and press the Enter key.
+- Now use the cursor keys to move the menu selection to `P5 I2C` and press the Enter key.
+- A box will appear asking `Would you like the ARM I2C interface to be enabled?`
+- Press Enter to say `Yes`
+- A box should appear saying `The ARM I2C interface is enabled`, press Enter to close it.
+- Press the Tab key twice to select `Finish` and press the Enter key to close the configuration tool.
+
 
 # Modify /boot/config.txt
 
@@ -24,7 +43,7 @@ sudo nano /boot/config.txt
 enable_uart=1
 ```
 
-- Now find the line `dtparam=i2c_arm=on` and edit it to look like the line below (if it's not there just add the following line). This increases the refresh speed of the OLED display;
+- Now find the line `dtparam=i2c_arm=on` and edit it to look like the line below. This increases the refresh speed of the OLED display;
 
 ```
 dtparam=i2c_arm=on,i2c_arm_baudrate=400000
