@@ -26,7 +26,7 @@ If for some reason the pedal cannot connect to your amp it will display the foll
 
 ## Normal Usage
 
-On connecting to the amp, onboard preset 1 is selected by default. Tap the Drive, Delay or Mod switches to turn the Drive, Delay or Mod pedals on or off.
+On connecting to the amp, the last used preset is selected by default (Preset 1 in this case). Tap the Drive, Delay or Mod switches to turn the Drive, Delay or Mod pedals on or off.
 
 ![Ready](assets/Pedal_Ready_For_Use.jpg)
 
