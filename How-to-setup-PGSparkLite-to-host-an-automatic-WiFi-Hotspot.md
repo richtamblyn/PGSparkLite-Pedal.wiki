@@ -381,3 +381,5 @@ fi
 ```
 sudo chmod +x /usr/bin/autohotspot
 ```
+
+That's it, you are ready to go. Thanks to Willem Me and Tino for their contributions to the development of this script.
