@@ -15,33 +15,61 @@ To use the [PGSparkLite web interface](https://github.com/richtamblyn/PGSparkLit
 - Update Raspbian to latest packages
 
 ```
-sudo apt-get update
-sudo apt-get upgrade
+sudo apt update
+sudo apt upgrade
 ```
 
-# Check DNSMasq version
+# Install hostapd and dnsmasq
 
-- Check the version of dnsmasq installed
-
-```
-dpkg -s dnsmasq
-```
-
-- If you see the following message then proceed to the next step;
+- The hostapd hotspot client and dnsmasq lightweight DNS server must be installed.
 
 ```
-dpkg-query: package 'dnsmasq' is not installed and no information is available
-Use dpkg --info (= dpkg-deb --info) to examine archive files.
+sudo apt install hostapd dnsmasq -y
 ```
 
-- If it reports a version lower than 2.77, execute the following command;
+- The installers will have setup the services so they run automatically when PGSparkLite is started. For this setup they only need to be started if the home router is not found. We must disable the automatic startup using the following commands;
 
 ```
-sudo apt-get purge dns-root-data
+sudo systemctl unmask hostapd
+sudo systemctl disable hostapd
+sudo systemctl disable dnsmasq
 ```
 
-# Install hostapd
+# Hotspot Configuration
 
-- The hostapd hotspot client and dnsmasq lightweight dns server must be installed.
+- Now the hotspot configuration file can be setup. This contains the name of the WiFi network identifier you will need to connect to (SSID) and the password. Execute the following command to create a hostapd configuration file;
+
+```
+sudo nano /etc/hostapd/hostapd.conf
+```
+
+- Add the following lines
+
+```
+#2.4GHz setup wifi 80211 b,g,n
+interface=wlan0
+driver=nl80211
+ssid=PGSparkLite
+hw_mode=g
+channel=8
+wmm_enabled=0
+macaddr_acl=0
+auth_algs=1
+ignore_broadcast_ssid=0
+wpa=2
+wpa_passphrase=positivegrid
+wpa_key_mgmt=WPA-PSK
+wpa_pairwise=CCMP TKIP
+rsn_pairwise=CCMP
+#80211n - Change GB to your WiFi country code
+country_code=GB
+ieee80211n=1
+ieee80211d=1
+```
+- The `ssid` is the name of the WiFi network broadcast from the Raspberry Pi (set to `PGSparkLite` above, adjust to suit)
+- The `channel` can be set between 1 and 13. If you are having trouble connecting because of too many WiFi signals in your area then try another channel.
+- `wpa_passphrase` is the password you need to enter when you connect a device to the Raspberry Pi hotspot (set to `positivegrid` above, adjust to suit)
+- The `country_code` should be set to your country to comply with local RF laws. You may also experience connection issues if this is not correct. Your country code can be found in `/etc/wpa_supplicant/wpa_supplicant.conf` or in the Raspberry Pi Configuration tool under Localisation settings.
+- Save the configuration file by pressing `CTRL+O` and `CTRL+X` to exit.
 
 
