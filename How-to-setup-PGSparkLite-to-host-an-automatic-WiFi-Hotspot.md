@@ -66,10 +66,46 @@ country_code=GB
 ieee80211n=1
 ieee80211d=1
 ```
-- The `ssid` is the name of the WiFi network broadcast from the Raspberry Pi (set to `PGSparkLite` above, adjust to suit)
-- The `channel` can be set between 1 and 13. If you are having trouble connecting because of too many WiFi signals in your area then try another channel.
-- `wpa_passphrase` is the password you need to enter when you connect a device to the Raspberry Pi hotspot (set to `positivegrid` above, adjust to suit)
-- The `country_code` should be set to your country to comply with local RF laws. You may also experience connection issues if this is not correct. Your country code can be found in `/etc/wpa_supplicant/wpa_supplicant.conf` or in the Raspberry Pi Configuration tool under Localisation settings.
+The `ssid` is the name of the WiFi network broadcast from the Raspberry Pi (set to `PGSparkLite` above, adjust to suit)
+The `channel` can be set between 1 and 13. If you are having trouble connecting because of too many WiFi signals in your area then try another channel.
+`wpa_passphrase` is the password you need to enter when you connect a device to the Raspberry Pi hotspot (set to `positivegrid` above, adjust to suit)
+The `country_code` should be set to your country to comply with local RF laws. You may also experience connection issues if this is not correct. Your country code can be found in `/etc/wpa_supplicant/wpa_supplicant.conf` or in the Raspberry Pi Configuration tool under Localisation settings.
+
 - Save the configuration file by pressing `CTRL+O` and `CTRL+X` to exit.
 
+- Update the defaults file to use our new configuration file;
 
+```
+sudo nano /etc/default/hostapd
+```
+
+- Change `#DAEMON_CONF=""` to the following;
+
+```
+DAEMON_CONF="/etc/hostapd/hostapd.conf"
+```
+Remember to remove the `#` from the front of the line.
+
+- To save the file press `CTRL+O` and `CTRL+X` to exit.
+
+# DNSmasq configuration
+
+- DNSMasq needs to be configured to allow the Raspberry Pi to act as a router and issue IP addresses. Open the `dnsmasq.conf` file using the following command;
+
+```
+sudo nano /etc/dnsmasq.conf
+```
+
+- Go to the bottom of the file and add the following lines;
+
+```
+#AutoHotspot Config
+#stop DNSmasq from using resolv.conf
+no-resolv
+#Interface to use
+interface=wlan0
+bind-interfaces
+dhcp-range=10.0.0.50,10.0.0.150,12h
+```
+
+- Save the file by pressing `CTRL+O` and `CTRL+X` to exit.
