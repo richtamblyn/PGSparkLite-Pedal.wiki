@@ -46,4 +46,4 @@ The following components are used to create the PGSparkLite Version 2 pedal:
 
 # Wiring Diagram
 
-![Wiring Diagram](assets/PGSparkLite_V2_Wiring_Diagram.JPG)
+![Wiring Diagram](assets/images/v2/PGSparkLite_V2_Wiring_Diagram.JPG)

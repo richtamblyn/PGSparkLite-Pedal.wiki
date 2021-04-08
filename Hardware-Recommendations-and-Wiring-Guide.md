@@ -43,4 +43,4 @@ The following components are used to create the PGSparkLite pedal:
 
 Just a note with regards the OLED display; Some come with the GND and VDD inputs reversed so ensure that your wiring matches your display rather than my diagram.
 
-![Wiring Diagram](assets/PGSparkLite-Pedal_bb.png)
+![Wiring Diagram](assets/images/v1/PGSparkLite-Pedal_bb.png)
