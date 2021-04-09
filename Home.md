@@ -2,7 +2,7 @@
 
 This project extends the functionality of the PGSparkLite web interface (https://github.com/richtamblyn/PGSparkLite) to allow control of a Positive Grid Spark 40 amp using physical footswitches, On/Off status LEDs and supports an OLED or LCD display.
 
-![PGSparkLite Pedal Prototype](https://raw.githubusercontent.com/wiki/richtamblyn/PGSparkLite-Pedal/assets/images/v2/Pedal_V2_Hardware.jpg)
+![PGSparkLite Pedal Prototype](https://raw.githubusercontent.com/wiki/richtamblyn/PGSparkLite-Pedal/assets/images/v2/Pedal_v2_Hardware.jpg)
 
 ## Getting Started
 
