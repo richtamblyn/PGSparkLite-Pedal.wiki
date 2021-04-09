@@ -76,7 +76,7 @@ sudo pip3 install -r requirements.txt
 cp config_example.py config.py
 ```
 
-The config file contains the following settings, depending on the components you are using you may need to adjust some values;
+The config file contains the following settings, depending on the components you are using you may need to adjust some values. If you're using V2 hardware you'll need to uncomment the switches and LED at the bottom of the file.
 
 ```
 ###########################################################################
@@ -151,9 +151,9 @@ mod_led_gpio = 14 # We use this LED as a Power indicator until the code starts u
 mod_button_gpio = 13
 
 # Optional switches (Hardware v2)
-reverb_led_gpio = 18
-reverb_button_gpio = 24
-preset_button_gpio = 23
+# reverb_led_gpio = 18
+# reverb_button_gpio = 24
+# preset_button_gpio = 23
 ```
 
 - Execute the following commands to allow the PGSparkLite-Pedal startup and shutdown scripts to run;
