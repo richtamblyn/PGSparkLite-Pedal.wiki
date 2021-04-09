@@ -46,7 +46,9 @@ You can also cycle through presets you have created using the [PGSparkLite web i
 
 Tap the Preset switch to change the preset mode to 'User' (Tapping the Preset switch again will return you to the 'Amp' presets).
 
-You will now see the letter 'U' in front of the preset number to indicate this is a User preset. The preset names are also shown as you cycle through the list (this feature is not available with Amp presets currently).
+You will now see the letter 'U' in front of the preset number to indicate this is a User preset and the asterisk to indicate the preset is not yet selected. 
+
+The preset names are also shown as you cycle through the list (this feature is not available with Amp presets currently).
 
 ![User_Preset](assets/images/v2/Pedal_User_Preset.jpg)
 

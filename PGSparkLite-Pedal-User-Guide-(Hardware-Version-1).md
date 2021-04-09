@@ -22,11 +22,11 @@ The software version is shown while the Pedal attempts to connect to your Spark.
 
 If for some reason the pedal cannot connect to your amp it will display the following message. It will continue to try and connect to the amp, logging the number of attempts as it goes. 
 
-![Connection_Issue](assets/images/v1/Pedal_Is_Amp_On.jpg/)
+![Connection_Issue](assets/images/v1/Pedal_Is_Amp_On.jpg)
 
 ## Normal Usage
 
-On connecting to the amp, the last used preset is selected by default (Preset 1 in this case). Tap the Drive, Delay or Mod switches to turn the Drive, Delay or Mod pedals on or off.
+On connecting to the amp, the last used preset is selected by default; Amp Preset 1 in this case. This is indicated by the 'A' in front of the preset number. Tap the Drive, Delay or Mod switches to turn the Drive, Delay or Mod pedals on or off.
 
 ![Ready](assets/images/v1/Pedal_Ready_For_Use.jpg)
 
@@ -38,6 +38,19 @@ To change the preset, tap the Up or Down switches to move through the numbers. T
 Tap the Select switch to change to the preset. Once selected, the asterisk disappears and the On/Off LEDs are updated to reflect the new Preset settings. The Drive, Delay and Mod pedals are On in the image below, this is indicated by all three LEDs being lit.
 
 ![Selected_Preset](assets/images/v1/Pedal_Selected_Preset.jpg)
+
+## User Presets
+You can also cycle through presets you have created using the [PGSparkLite web interface](https://github.com/richtamblyn/PGSparkLite); 
+
+Hold the Up switch for 2 seconds to change the preset mode to 'User' (Holding the Up switch again will return you to the 'Amp' presets).
+
+You will now see the letter 'U' in front of the preset number to indicate this is a User preset and the asterisk to indicate the preset is not yet selected.
+
+![User_Preset](assets/images/v1/Pedal_User_Preset.jpg)
+
+Select the preset in the same way as an Amp preset by tapping the Select switch. The asterisk disappears and the On/Off LEDs are updated to reflect the new Preset settings.
+
+![User_Preset_Selected](assets/images/v1/Pedal_User_Preset_Selected.jpg)
 
 ## Shutting Down
 
