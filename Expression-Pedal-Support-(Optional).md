@@ -10,7 +10,7 @@ The original intention of this mini-project was to create a Wah-wah effect using
 
 By default, the expression pedal will control the master volume knob of your selected Amp. 
 
-You can assign any knob parameter to the expression pedal simply by double-clicking it (or double tapping on a mobile/tablet). When assigned, the knob parameter is surrounded by a dashed border. Double-clicking (or tapping) the knob parameter again, returns the expression pedal to the default behaviour.
+You can assign any knob parameter to the expression pedal simply by double-clicking it (or double tapping on a mobile/tablet) in the PGSparkLite web app. When assigned, the knob parameter is surrounded by a dashed border. Double-clicking (or tapping) the knob parameter again, returns the expression pedal to the default behaviour.
 
 ![Parameter selected for expression pedal control](assets/images/exp-pedal/parameter-selected.JPG)
 
