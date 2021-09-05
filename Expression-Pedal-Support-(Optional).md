@@ -1,6 +1,6 @@
 # Overview
 
-If you'd like to install the additional hardware components to support control of PGSparklite using an expression pedal, you've come to the right place!
+If you'd like to install the additional hardware components to support control of [PGSparklite](https://github.com/richtamblyn/PGSparkLite) using an expression pedal, you've come to the right place!
 
 ## History
 
@@ -10,7 +10,7 @@ The original intention of this mini-project was to create a Wah-wah effect using
 
 By default, the expression pedal will control the master volume knob of your selected Amp. 
 
-You can assign any knob parameter to the expression pedal simply by double-clicking it (or double tapping on a mobile/tablet) in the PGSparkLite web app. When assigned, the knob parameter is surrounded by a dashed border. Double-clicking (or tapping) the knob parameter again, returns the expression pedal to the default behaviour.
+You can assign any knob parameter to the expression pedal simply by double-clicking it (or double tapping on a mobile/tablet) in the [PGSparkLite](https://github.com/richtamblyn/PGSparkLite) web app. When assigned, the knob parameter is surrounded by a dashed border. Double-clicking (or tapping) the knob parameter again, returns the expression pedal to the default behaviour.
 
 ![Parameter selected for expression pedal control](assets/images/exp-pedal/parameter-selected.JPG)
 
