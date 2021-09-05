@@ -6,6 +6,7 @@ If you'd like to add the additional hardware components to support control of PG
 
 The following components are required:
 
-| Description                 | Quantity  | Example Supplier (UK) | Notes |
-|-----------------------------|-----------|-----------------------|-------|
+| Description                                    | Quantity  | Example Supplier (UK)                                     | Notes |
+|------------------------------------------------|-----------|-----------------------------------------------------------|-------|
+| ADS1115 16 Bit I2C Analog-to-Digital Converter | 1         | [Amazon](https://www.amazon.co.uk/gp/product/B07RGHK4PT/) |       |
 | 
