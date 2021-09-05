@@ -12,7 +12,7 @@ By default, the expression pedal will control the master volume knob of your sel
 
 You can assign any knob parameter to the expression pedal simply by double-clicking it (or double tapping on a mobile/tablet). When assigned, the knob parameter is surrounded by a dashed border. Double-clicking (or tapping) the knob parameter again, returns the expression pedal to the default behaviour.
 
-![Parameter selected for expression pedal control](assets/images/exp-pedal/parameter-selected.jpg)
+![Parameter selected for expression pedal control](assets/images/exp-pedal/parameter-selected.JPG)
 
 # Prerequisites
 
@@ -46,7 +46,7 @@ This diagram shows the wiring required to add Expression Pedal support only. It 
 
 **NOTE:** The Jack Socket Tip is wired to the A0 pin on the ADS1115 board. Your Jack Socket may also look different to the one shown in the diagram.
 
-![Expression Pedal Wiring](assets/images/exp-pedal/exp-pedal-wiring.jpg)
+![Expression Pedal Wiring](assets/images/exp-pedal/exp-pedal-wiring.JPG)
 
 # Software Setup
 
