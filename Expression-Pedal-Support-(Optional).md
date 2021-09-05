@@ -42,7 +42,7 @@ The following components are required:
 
 # Wiring Diagram
 
-This diagram shows the wiring required to add Expression Pedal support only. It is fully compatible with the wiring required for both hardware version 1 and 2 of the pedal build. 
+This diagram shows the wiring required to add Expression Pedal support only. It is fully compatible with the wiring required for both hardware version 1 and 2 of the [PGSparkLite-Pedal](https://github.com/richtamblyn/PGSparkLite-Pedal) build. 
 
 **NOTE:** The Jack Socket Tip is wired to the A0 pin on the ADS1115 board. Your Jack Socket may also look different to the one shown in the diagram.
 
