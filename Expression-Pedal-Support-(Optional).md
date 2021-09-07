@@ -154,6 +154,7 @@ expression_adc_channel = 0
 expression_adc_gain = 2
 expression_max_voltage = 32767
 expression_min_voltage = 10
+expression_precision = 0.005
 ```
 
 - Change the `expression_max_voltage` and `expression_min_voltage` properties to the values you measured earlier.
