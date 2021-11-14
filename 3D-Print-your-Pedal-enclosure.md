@@ -21,3 +21,5 @@ You'll need to install OpenSCAD in order to modify and render the PGSparkLite-Pe
 Although both top and bottom parts of the enclosure are included in the file, I'd recommend splitting them into two to allow you to print them separately. This way you can use a smaller 3D printer to get the job done (The box in the photo below was printed on a Creality Ender 3 Printer).
 
 ![PGSparkLite Pedal](https://raw.githubusercontent.com/wiki/richtamblyn/PGSparkLite-Pedal/assets/images/PGSparkLite_v3_Hardware.jpg)
+
+![PGSparkLite Pedal](https://raw.githubusercontent.com/wiki/richtamblyn/PGSparkLite-Pedal/assets/images/PGSparkLite_v3_Hardware_Side.jpg)
