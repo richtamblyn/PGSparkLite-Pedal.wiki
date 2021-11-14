@@ -2,6 +2,9 @@
 
 If you'd like to install the additional hardware components to support control of [PGSparklite](https://github.com/richtamblyn/PGSparkLite) using an expression pedal, you've come to the right place!
 
+![PGSparkLite Pedal](https://raw.githubusercontent.com/wiki/richtamblyn/PGSparkLite-Pedal/assets/images/PGSparkLite_v3_Hardware.jpg)
+
+
 ## History
 
 The original intention of this mini-project was to create a Wah-wah effect using the Guitar EQ introduced in the latest firmware upgrade to the Spark 40 Amp. Unfortunately the speed of processing required to update five EQ settings simultaneously whilst playing meant that it wasn't possible to create a realistic (or usable) Wah sound. My research was not wasted though as it was possible to control a single effect parameter without noticeable delay.
