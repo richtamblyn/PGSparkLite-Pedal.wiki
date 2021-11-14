@@ -8,7 +8,7 @@ You can create your own custom 3D printed PGSparkLite-Pedal enclosure using free
 
 Steve Cooper of [The Gadget Shed](https://gadgetshed.com/blog/guitar-stomp-box-enclosure) has created a fully customisable 3D model of the PGSparkLite pedal using the free OpenSCAD software. 
 
-The template allows to easily adjust the size and angle of the enclosure, the location of the holes, labels, logo, screen. All just by modifying a few values in the file.
+The template allows you to easily adjust the size and angle of the enclosure, the location of the holes, labels, logo, screen, everything! All just by modifying a few values in the file.
 
 You'll need to install OpenSCAD in order to modify and render the PGSparkLite-Pedal template. You can download it from here: https://openscad.org/downloads.html
 
@@ -18,7 +18,9 @@ You'll need to install OpenSCAD in order to modify and render the PGSparkLite-Pe
 
 ## Recommendations
 
-Although both top and bottom parts of the enclosure are included in the file, I'd recommend splitting them into two to allow you to print them separately. This way you can use a smaller 3D printer to get the job done (The box in the photo below was printed on a Creality Ender 3 Printer).
+Although both top and bottom parts of the enclosure are included in the file, I'd recommend splitting them into two to allow you to print them separately. This way you can use a smaller 3D printer to get the job done (The box in the photos below was printed on a Creality Ender 3 Printer).
+
+## Photos
 
 ![PGSparkLite Pedal](https://raw.githubusercontent.com/wiki/richtamblyn/PGSparkLite-Pedal/assets/images/PGSparkLite_v3_Hardware.jpg)
 
