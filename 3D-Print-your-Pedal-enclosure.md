@@ -14,7 +14,7 @@ You'll need to install OpenSCAD in order to modify and render the PGSparkLite-Pe
 
 ## Template File
 
-[Download the latest PGSparkLite-Pedal OpenSCAD file from here.]()
+[Download the latest PGSparkLite-Pedal OpenSCAD file from here.](https://raw.githubusercontent.com/wiki/richtamblyn/PGSparkLite-Pedal/assets/openscad/PGSparkLite-v3-Hardware.scad)
 
 ## Recommendations
 
